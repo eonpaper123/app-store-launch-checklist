@@ -5,8 +5,6 @@ description: Plan, build and ship a mobile app to the Apple App Store with an AI
 
 # App Store launch checklist (AI-agent workflow)
 
-Derived from a freeCodeCamp-based walkthrough of building “Codexgram” with Codex + GPT-6 Astra + Expo.
-
 ## 1. Plan before code
 
 - Enter Plan Mode; let the agent interview: idea, goal, features, screens, user flows, stack.

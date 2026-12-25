@@ -3,8 +3,6 @@
 Every item is written so a coding agent can confirm it from the repository, the build, or a live URL.
 Record `PASS` / `FAIL` / `N/A` with evidence (file:line, command output, or URL + HTTP status). Never mark PASS without evidence.
 
-Grounding: Apple App Store Review Guidelines (https://developer.apple.com/app-store/review/guidelines/), App Privacy Details, App Review Help 5.1.1(v) account deletion, App Store Connect screenshot specifications - fetched 2026-12-25.
-
 ## 1. Metadata & App Review readiness (Guidelines 2.1 / 2.3)
 
 - [ ] 1.1 App name / subtitle / description match what the app actually does; no claims for unreleased features.
@@ -86,7 +84,7 @@ find . -name "PrivacyInfo.xcprivacy"
 curl -s -o /dev/null -w "%{http_code} %{url_effective}\n" <privacy-url> <support-url> <marketing-url>
 ```
 
-## Apple sources (fetched 2026-12-25)
+## Apple references
 
 - App Store Review Guidelines: https://developer.apple.com/app-store/review/guidelines/
 - App Privacy Details: https://developer.apple.com/app-store/app-privacy-details/
