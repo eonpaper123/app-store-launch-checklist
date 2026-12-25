@@ -16,6 +16,8 @@ Original post: https://xhslink.cn/o/4d4N4IW1mtA
 
 ## Usage
 
+See PREFLIGHT.md for the agent-verifiable pre-submission self-check list.
+
 Copy `SKILL.md` into your agent's skills directory, e.g.:
 
 ```
@@ -25,3 +27,4 @@ Copy `SKILL.md` into your agent's skills directory, e.g.:
 ## License
 
 MIT
+

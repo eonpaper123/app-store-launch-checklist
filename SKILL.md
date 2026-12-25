@@ -41,3 +41,8 @@ Derived from a freeCodeCamp-based walkthrough of building “Codexgram” with C
 ## 6. Acceptance order
 
 Plan → design system → implementation → real-device test → legal pages → App Store submission → monitoring. Treat each stage as a gate; do not skip legal/monitoring because code “works”.
+
+## Pre-submission self-check
+
+Before submitting, run every item in PREFLIGHT.md (agent-verifiable checklist: metadata, login, account deletion, privacy, payments, UGC, technical, post-launch). Each item requires PASS/FAIL/N/A with evidence.
+
